@@ -1,0 +1,12 @@
+<panel width="320" height="320" backgroundColor="#000000cc" borderRadius="12" padding="16" flexDirection="column" alignItems="center" gap="6">
+  <text fontSize="20" color="#00ffff" fontWeight="bold">SELECT MODE</text>
+  <text name="btn-classic" fontSize="14" color="#00ffcc" backgroundColor="#00333388" padding="5" borderRadius="6" width="220" textAlign="center" hover-backgroundColor="#00555588" cursor="pointer">Classic - 20 waves</text>
+  <text name="btn-survival" fontSize="14" color="#ff8844" backgroundColor="#00333388" padding="5" borderRadius="6" width="220" textAlign="center" hover-backgroundColor="#00555588" cursor="pointer">Survival - Endless</text>
+  <text name="btn-blitz" fontSize="14" color="#ff4466" backgroundColor="#00333388" padding="5" borderRadius="6" width="220" textAlign="center" hover-backgroundColor="#00555588" cursor="pointer">Blitz - 60s attack</text>
+  <text name="btn-wave_defense" fontSize="14" color="#44ff88" backgroundColor="#00333388" padding="5" borderRadius="6" width="220" textAlign="center" hover-backgroundColor="#00555588" cursor="pointer">Wave Defense - 10 challenges</text>
+  <text name="btn-daily" fontSize="14" color="#ffcc00" backgroundColor="#00333388" padding="5" borderRadius="6" width="220" textAlign="center" hover-backgroundColor="#00555588" cursor="pointer">Daily - Seeded waves</text>
+  <text name="btn-practice" fontSize="14" color="#88ff88" backgroundColor="#00333388" padding="5" borderRadius="6" width="220" textAlign="center" hover-backgroundColor="#00555588" cursor="pointer">Practice - No damage</text>
+  <text name="btn-turret" fontSize="14" color="#ff88ff" backgroundColor="#00333388" padding="5" borderRadius="6" width="220" textAlign="center" hover-backgroundColor="#00555588" cursor="pointer">Turret - Single turret</text>
+  <text name="btn-marathon" fontSize="14" color="#8888ff" backgroundColor="#00333388" padding="5" borderRadius="6" width="220" textAlign="center" hover-backgroundColor="#00555588" cursor="pointer">Marathon - 50 waves</text>
+  <text name="btn-back" fontSize="14" color="#888888" backgroundColor="#33333388" padding="5" borderRadius="6" width="120" textAlign="center" hover-backgroundColor="#55555588" cursor="pointer">BACK</text>
+</panel>

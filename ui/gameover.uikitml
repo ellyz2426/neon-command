@@ -1,0 +1,12 @@
+<panel width="280" height="240" backgroundColor="#000000cc" borderRadius="12" padding="16" flexDirection="column" alignItems="center" gap="6">
+  <text fontSize="22" color="#ff4444" fontWeight="bold">GAME OVER</text>
+  <text name="final-score" fontSize="16" color="#00ffcc">Score: 0</text>
+  <text name="final-wave" fontSize="14" color="#ffcc00">Waves: 0</text>
+  <text name="final-cities" fontSize="14" color="#44ff88">Cities Saved: 0</text>
+  <text name="final-intercepts" fontSize="14" color="#88aaff">Interceptions: 0</text>
+  <text name="final-mode" fontSize="12" color="#888888">Mode: classic</text>
+  <container flexDirection="row" gap="10">
+    <text name="btn-rematch" fontSize="14" color="#00ffcc" backgroundColor="#00333388" padding="8" borderRadius="6" width="100" textAlign="center" hover-backgroundColor="#00555588" cursor="pointer">REMATCH</text>
+    <text name="btn-menu" fontSize="14" color="#888888" backgroundColor="#33333388" padding="8" borderRadius="6" width="100" textAlign="center" hover-backgroundColor="#55555588" cursor="pointer">MENU</text>
+  </container>
+</panel>

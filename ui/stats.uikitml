@@ -1,0 +1,14 @@
+<panel width="280" height="280" backgroundColor="#000000cc" borderRadius="12" padding="12" flexDirection="column" alignItems="center" gap="4">
+  <text fontSize="18" color="#00ffff" fontWeight="bold">STATS</text>
+  <text name="stat-0" fontSize="11" color="#cccccc">Games Played: 0</text>
+  <text name="stat-1" fontSize="11" color="#cccccc">Best Score: 0</text>
+  <text name="stat-2" fontSize="11" color="#cccccc">Total Score: 0</text>
+  <text name="stat-3" fontSize="11" color="#cccccc">Best Wave: 0</text>
+  <text name="stat-4" fontSize="11" color="#cccccc">Total Interceptions: 0</text>
+  <text name="stat-5" fontSize="11" color="#cccccc">Cities Saved: 0</text>
+  <text name="stat-6" fontSize="11" color="#cccccc">Perfect Waves: 0</text>
+  <text name="stat-7" fontSize="11" color="#cccccc">Best Multi-Kill: 0</text>
+  <text name="stat-8" fontSize="11" color="#cccccc">Level: 1</text>
+  <text name="stat-9" fontSize="11" color="#cccccc">XP: 0/150</text>
+  <text name="btn-back" fontSize="12" color="#888888" backgroundColor="#33333388" padding="4" borderRadius="6" width="100" textAlign="center" hover-backgroundColor="#55555588" cursor="pointer">BACK</text>
+</panel>

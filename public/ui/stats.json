@@ -1,0 +1,315 @@
+{
+  "element": {
+    "sourceTag": "panel",
+    "type": "custom",
+    "children": [
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "STATS"
+        ],
+        "properties": {
+          "fontsize": "18",
+          "color": "#00ffff",
+          "fontweight": "bold"
+        },
+        "dataUid": "uid-2"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Games Played: 0"
+        ],
+        "properties": {
+          "name": "stat-0",
+          "fontsize": "11",
+          "color": "#cccccc"
+        },
+        "dataUid": "uid-3"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Best Score: 0"
+        ],
+        "properties": {
+          "name": "stat-1",
+          "fontsize": "11",
+          "color": "#cccccc"
+        },
+        "dataUid": "uid-4"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Total Score: 0"
+        ],
+        "properties": {
+          "name": "stat-2",
+          "fontsize": "11",
+          "color": "#cccccc"
+        },
+        "dataUid": "uid-5"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Best Wave: 0"
+        ],
+        "properties": {
+          "name": "stat-3",
+          "fontsize": "11",
+          "color": "#cccccc"
+        },
+        "dataUid": "uid-6"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Total Interceptions: 0"
+        ],
+        "properties": {
+          "name": "stat-4",
+          "fontsize": "11",
+          "color": "#cccccc"
+        },
+        "dataUid": "uid-7"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Cities Saved: 0"
+        ],
+        "properties": {
+          "name": "stat-5",
+          "fontsize": "11",
+          "color": "#cccccc"
+        },
+        "dataUid": "uid-8"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Perfect Waves: 0"
+        ],
+        "properties": {
+          "name": "stat-6",
+          "fontsize": "11",
+          "color": "#cccccc"
+        },
+        "dataUid": "uid-9"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Best Multi-Kill: 0"
+        ],
+        "properties": {
+          "name": "stat-7",
+          "fontsize": "11",
+          "color": "#cccccc"
+        },
+        "dataUid": "uid-10"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Level: 1"
+        ],
+        "properties": {
+          "name": "stat-8",
+          "fontsize": "11",
+          "color": "#cccccc"
+        },
+        "dataUid": "uid-11"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "XP: 0/150"
+        ],
+        "properties": {
+          "name": "stat-9",
+          "fontsize": "11",
+          "color": "#cccccc"
+        },
+        "dataUid": "uid-12"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "BACK"
+        ],
+        "properties": {
+          "name": "btn-back",
+          "fontsize": "12",
+          "color": "#888888",
+          "backgroundcolor": "#33333388",
+          "padding": "4",
+          "borderradius": "6",
+          "width": "100",
+          "textalign": "center",
+          "hoverBackgroundcolor": "#55555588",
+          "cursor": "pointer"
+        },
+        "dataUid": "uid-13"
+      }
+    ],
+    "properties": {
+      "width": "280",
+      "height": "280",
+      "backgroundcolor": "#000000cc",
+      "borderradius": "12",
+      "padding": "12",
+      "flexdirection": "column",
+      "alignitems": "center",
+      "gap": "4"
+    },
+    "dataUid": "uid-1"
+  },
+  "classes": {},
+  "ranges": {
+    "uid-1": {
+      "start": {
+        "line": 0,
+        "column": 0
+      },
+      "end": {
+        "line": 13,
+        "column": 8
+      }
+    },
+    "uid-2": {
+      "start": {
+        "line": 1,
+        "column": 2
+      },
+      "end": {
+        "line": 1,
+        "column": 68
+      }
+    },
+    "uid-3": {
+      "start": {
+        "line": 2,
+        "column": 2
+      },
+      "end": {
+        "line": 2,
+        "column": 74
+      }
+    },
+    "uid-4": {
+      "start": {
+        "line": 3,
+        "column": 2
+      },
+      "end": {
+        "line": 3,
+        "column": 72
+      }
+    },
+    "uid-5": {
+      "start": {
+        "line": 4,
+        "column": 2
+      },
+      "end": {
+        "line": 4,
+        "column": 73
+      }
+    },
+    "uid-6": {
+      "start": {
+        "line": 5,
+        "column": 2
+      },
+      "end": {
+        "line": 5,
+        "column": 71
+      }
+    },
+    "uid-7": {
+      "start": {
+        "line": 6,
+        "column": 2
+      },
+      "end": {
+        "line": 6,
+        "column": 81
+      }
+    },
+    "uid-8": {
+      "start": {
+        "line": 7,
+        "column": 2
+      },
+      "end": {
+        "line": 7,
+        "column": 74
+      }
+    },
+    "uid-9": {
+      "start": {
+        "line": 8,
+        "column": 2
+      },
+      "end": {
+        "line": 8,
+        "column": 75
+      }
+    },
+    "uid-10": {
+      "start": {
+        "line": 9,
+        "column": 2
+      },
+      "end": {
+        "line": 9,
+        "column": 77
+      }
+    },
+    "uid-11": {
+      "start": {
+        "line": 10,
+        "column": 2
+      },
+      "end": {
+        "line": 10,
+        "column": 67
+      }
+    },
+    "uid-12": {
+      "start": {
+        "line": 11,
+        "column": 2
+      },
+      "end": {
+        "line": 11,
+        "column": 68
+      }
+    },
+    "uid-13": {
+      "start": {
+        "line": 12,
+        "column": 2
+      },
+      "end": {
+        "line": 12,
+        "column": 204
+      }
+    }
+  }
+}

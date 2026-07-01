@@ -1,0 +1,11 @@
+<panel width="320" height="280" backgroundColor="#000000cc" borderRadius="12" padding="16" flexDirection="column" alignItems="center" gap="8">
+  <text fontSize="28" color="#00ffff" fontWeight="bold">NEON COMMAND</text>
+  <text name="level-display" fontSize="10" color="#888888">Level 1</text>
+  <text name="btn-play" fontSize="16" color="#00ffff" backgroundColor="#00333388" padding="6" borderRadius="6" width="180" textAlign="center" hover-backgroundColor="#00555588" cursor="pointer">PLAY</text>
+  <text name="btn-scores" fontSize="16" color="#00ffff" backgroundColor="#00333388" padding="6" borderRadius="6" width="180" textAlign="center" hover-backgroundColor="#00555588" cursor="pointer">SCORES</text>
+  <text name="btn-achievements" fontSize="16" color="#00ffff" backgroundColor="#00333388" padding="6" borderRadius="6" width="180" textAlign="center" hover-backgroundColor="#00555588" cursor="pointer">ACHIEVEMENTS</text>
+  <text name="btn-stats" fontSize="16" color="#00ffff" backgroundColor="#00333388" padding="6" borderRadius="6" width="180" textAlign="center" hover-backgroundColor="#00555588" cursor="pointer">STATS</text>
+  <text name="btn-skins" fontSize="16" color="#00ffff" backgroundColor="#00333388" padding="6" borderRadius="6" width="180" textAlign="center" hover-backgroundColor="#00555588" cursor="pointer">CROSSHAIR SKINS</text>
+  <text name="btn-settings" fontSize="16" color="#00ffff" backgroundColor="#00333388" padding="6" borderRadius="6" width="180" textAlign="center" hover-backgroundColor="#00555588" cursor="pointer">SETTINGS</text>
+  <text name="btn-help" fontSize="16" color="#00ffff" backgroundColor="#00333388" padding="6" borderRadius="6" width="180" textAlign="center" hover-backgroundColor="#00555588" cursor="pointer">HELP</text>
+</panel>

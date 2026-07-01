@@ -1,0 +1,46 @@
+<panel width="300" height="300" backgroundColor="#000000cc" borderRadius="12" padding="12" flexDirection="column" alignItems="center" gap="4">
+  <text fontSize="18" color="#00ffff" fontWeight="bold">CROSSHAIR SKINS</text>
+  <container flexDirection="column" gap="4" width="100%">
+    <container flexDirection="row" justifyContent="space-between" width="100%">
+      <text name="btn-skin-0" fontSize="11" color="#00ffff" backgroundColor="#00333388" padding="4" borderRadius="4" width="120" textAlign="center" cursor="pointer">Neon Cyan</text>
+      <text name="skin-status-0" fontSize="9" color="#888888" width="100" textAlign="right">EQUIPPED</text>
+    </container>
+    <text name="skin-name-0" fontSize="1" color="#000000" display="none">x</text>
+    <container flexDirection="row" justifyContent="space-between" width="100%">
+      <text name="btn-skin-1" fontSize="11" color="#ff6600" backgroundColor="#00333388" padding="4" borderRadius="4" width="120" textAlign="center" cursor="pointer">Solar Flare</text>
+      <text name="skin-status-1" fontSize="9" color="#888888" width="100" textAlign="right">50 intercepts</text>
+    </container>
+    <text name="skin-name-1" fontSize="1" color="#000000" display="none">x</text>
+    <container flexDirection="row" justifyContent="space-between" width="100%">
+      <text name="btn-skin-2" fontSize="11" color="#ff44aa" backgroundColor="#00333388" padding="4" borderRadius="4" width="120" textAlign="center" cursor="pointer">Plasma Pink</text>
+      <text name="skin-status-2" fontSize="9" color="#888888" width="100" textAlign="right">Score 5,000</text>
+    </container>
+    <text name="skin-name-2" fontSize="1" color="#000000" display="none">x</text>
+    <container flexDirection="row" justifyContent="space-between" width="100%">
+      <text name="btn-skin-3" fontSize="11" color="#88ccff" backgroundColor="#00333388" padding="4" borderRadius="4" width="120" textAlign="center" cursor="pointer">Frost Core</text>
+      <text name="skin-status-3" fontSize="9" color="#888888" width="100" textAlign="right">Play 10 games</text>
+    </container>
+    <text name="skin-name-3" fontSize="1" color="#000000" display="none">x</text>
+    <container flexDirection="row" justifyContent="space-between" width="100%">
+      <text name="btn-skin-4" fontSize="11" color="#44ff44" backgroundColor="#00333388" padding="4" borderRadius="4" width="120" textAlign="center" cursor="pointer">Toxic Green</text>
+      <text name="skin-status-4" fontSize="9" color="#888888" width="100" textAlign="right">Reach wave 10</text>
+    </container>
+    <text name="skin-name-4" fontSize="1" color="#000000" display="none">x</text>
+    <container flexDirection="row" justifyContent="space-between" width="100%">
+      <text name="btn-skin-5" fontSize="11" color="#ffcc00" backgroundColor="#00333388" padding="4" borderRadius="4" width="120" textAlign="center" cursor="pointer">Royal Gold</text>
+      <text name="skin-status-5" fontSize="9" color="#888888" width="100" textAlign="right">Perfect wave</text>
+    </container>
+    <text name="skin-name-5" fontSize="1" color="#000000" display="none">x</text>
+    <container flexDirection="row" justifyContent="space-between" width="100%">
+      <text name="btn-skin-6" fontSize="11" color="#aa44ff" backgroundColor="#00333388" padding="4" borderRadius="4" width="120" textAlign="center" cursor="pointer">Void Purple</text>
+      <text name="skin-status-6" fontSize="9" color="#888888" width="100" textAlign="right">All modes</text>
+    </container>
+    <text name="skin-name-6" fontSize="1" color="#000000" display="none">x</text>
+    <container flexDirection="row" justifyContent="space-between" width="100%">
+      <text name="btn-skin-7" fontSize="11" color="#ff2200" backgroundColor="#00333388" padding="4" borderRadius="4" width="120" textAlign="center" cursor="pointer">Inferno</text>
+      <text name="skin-status-7" fontSize="9" color="#888888" width="100" textAlign="right">500 intercepts</text>
+    </container>
+    <text name="skin-name-7" fontSize="1" color="#000000" display="none">x</text>
+  </container>
+  <text name="btn-back" fontSize="12" color="#888888" backgroundColor="#33333388" padding="4" borderRadius="6" width="100" textAlign="center" hover-backgroundColor="#55555588" cursor="pointer">BACK</text>
+</panel>

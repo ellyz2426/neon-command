@@ -1,0 +1,5 @@
+<panel width="240" height="130" backgroundColor="#000000cc" borderRadius="12" padding="16" flexDirection="column" alignItems="center" gap="8">
+  <text name="wave-num" fontSize="20" color="#00ffcc" fontWeight="bold">Wave 1 Clear!</text>
+  <text name="city-bonus" fontSize="14" color="#44ff88">City Bonus: 600</text>
+  <text name="ammo-bonus" fontSize="14" color="#88aaff">Ammo Bonus: 50</text>
+</panel>

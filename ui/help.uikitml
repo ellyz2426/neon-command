@@ -1,0 +1,23 @@
+<panel width="320" height="340" backgroundColor="#000000cc" borderRadius="12" padding="12" flexDirection="column" alignItems="center" gap="4">
+  <text fontSize="18" color="#00ffff" fontWeight="bold">HELP</text>
+  <text fontSize="11" color="#ffcc00" fontWeight="bold">-- Browser Controls --</text>
+  <text fontSize="10" color="#cccccc">Mouse: Aim crosshair</text>
+  <text fontSize="10" color="#cccccc">Click: Fire counter-missile</text>
+  <text fontSize="10" color="#cccccc">ESC/P: Pause</text>
+  <text fontSize="10" color="#cccccc">R: Rematch (game over)</text>
+  <text fontSize="11" color="#ffcc00" fontWeight="bold">-- VR Controls --</text>
+  <text fontSize="10" color="#cccccc">Laser pointer: Aim</text>
+  <text fontSize="10" color="#cccccc">Trigger: Fire</text>
+  <text fontSize="10" color="#cccccc">B: Pause</text>
+  <text fontSize="11" color="#ffcc00" fontWeight="bold">-- Gameplay --</text>
+  <text fontSize="9" color="#cccccc">Defend 6 cities from incoming missiles</text>
+  <text fontSize="9" color="#cccccc">Fire counter-missiles to create blast zones</text>
+  <text fontSize="9" color="#cccccc">Blast zones destroy enemy missiles on contact</text>
+  <text fontSize="9" color="#cccccc">Cities destroyed = game over when all gone</text>
+  <text fontSize="11" color="#ffcc00" fontWeight="bold">-- Threat Types --</text>
+  <text fontSize="9" color="#ff3333">Red: Normal missile - straight path</text>
+  <text fontSize="9" color="#ff8800">Orange: MIRV - splits into 3</text>
+  <text fontSize="9" color="#ff00ff">Magenta: Smart - dodges blasts</text>
+  <text fontSize="9" color="#ff4444">Red box: Bomber - drops bombs</text>
+  <text name="btn-back" fontSize="12" color="#888888" backgroundColor="#33333388" padding="4" borderRadius="6" width="100" textAlign="center" hover-backgroundColor="#55555588" cursor="pointer">BACK</text>
+</panel>

@@ -1,0 +1,24 @@
+<panel width="320" height="340" backgroundColor="#000000cc" borderRadius="12" padding="10" flexDirection="column" alignItems="center" gap="2">
+  <text fontSize="18" color="#00ffff" fontWeight="bold">ACHIEVEMENTS</text>
+  <text name="page-info" fontSize="10" color="#888888">1/3</text>
+  <text name="ach-0" fontSize="9" color="#cccccc">---</text>
+  <text name="ach-1" fontSize="9" color="#cccccc">---</text>
+  <text name="ach-2" fontSize="9" color="#cccccc">---</text>
+  <text name="ach-3" fontSize="9" color="#cccccc">---</text>
+  <text name="ach-4" fontSize="9" color="#cccccc">---</text>
+  <text name="ach-5" fontSize="9" color="#cccccc">---</text>
+  <text name="ach-6" fontSize="9" color="#cccccc">---</text>
+  <text name="ach-7" fontSize="9" color="#cccccc">---</text>
+  <text name="ach-8" fontSize="9" color="#cccccc">---</text>
+  <text name="ach-9" fontSize="9" color="#cccccc">---</text>
+  <text name="ach-10" fontSize="9" color="#cccccc">---</text>
+  <text name="ach-11" fontSize="9" color="#cccccc">---</text>
+  <text name="ach-12" fontSize="9" color="#cccccc">---</text>
+  <text name="ach-13" fontSize="9" color="#cccccc">---</text>
+  <text name="ach-14" fontSize="9" color="#cccccc">---</text>
+  <container flexDirection="row" gap="8">
+    <text name="btn-prev" fontSize="12" color="#888888" backgroundColor="#33333388" padding="4" borderRadius="4" width="60" textAlign="center" hover-backgroundColor="#55555588" cursor="pointer">&lt; Prev</text>
+    <text name="btn-next" fontSize="12" color="#888888" backgroundColor="#33333388" padding="4" borderRadius="4" width="60" textAlign="center" hover-backgroundColor="#55555588" cursor="pointer">Next &gt;</text>
+  </container>
+  <text name="btn-back" fontSize="12" color="#888888" backgroundColor="#33333388" padding="4" borderRadius="6" width="100" textAlign="center" hover-backgroundColor="#55555588" cursor="pointer">BACK</text>
+</panel>

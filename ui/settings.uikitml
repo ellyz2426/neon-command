@@ -1,0 +1,28 @@
+<panel width="300" height="280" backgroundColor="#000000cc" borderRadius="12" padding="16" flexDirection="column" alignItems="center" gap="8">
+  <text fontSize="18" color="#00ffff" fontWeight="bold">SETTINGS</text>
+  <container flexDirection="row" alignItems="center" gap="6">
+    <text fontSize="12" color="#cccccc" width="70">Master:</text>
+    <text name="btn-master-dn" fontSize="14" color="#888888" backgroundColor="#33333388" padding="4" borderRadius="4" width="30" textAlign="center" cursor="pointer">-</text>
+    <text name="master-val" fontSize="12" color="#00ffcc" width="50" textAlign="center">80%</text>
+    <text name="btn-master-up" fontSize="14" color="#888888" backgroundColor="#33333388" padding="4" borderRadius="4" width="30" textAlign="center" cursor="pointer">+</text>
+  </container>
+  <container flexDirection="row" alignItems="center" gap="6">
+    <text fontSize="12" color="#cccccc" width="70">SFX:</text>
+    <text name="btn-sfx-dn" fontSize="14" color="#888888" backgroundColor="#33333388" padding="4" borderRadius="4" width="30" textAlign="center" cursor="pointer">-</text>
+    <text name="sfx-val" fontSize="12" color="#00ffcc" width="50" textAlign="center">80%</text>
+    <text name="btn-sfx-up" fontSize="14" color="#888888" backgroundColor="#33333388" padding="4" borderRadius="4" width="30" textAlign="center" cursor="pointer">+</text>
+  </container>
+  <container flexDirection="row" alignItems="center" gap="6">
+    <text fontSize="12" color="#cccccc" width="70">Music:</text>
+    <text name="btn-music-dn" fontSize="14" color="#888888" backgroundColor="#33333388" padding="4" borderRadius="4" width="30" textAlign="center" cursor="pointer">-</text>
+    <text name="music-val" fontSize="12" color="#00ffcc" width="50" textAlign="center">50%</text>
+    <text name="btn-music-up" fontSize="14" color="#888888" backgroundColor="#33333388" padding="4" borderRadius="4" width="30" textAlign="center" cursor="pointer">+</text>
+  </container>
+  <container flexDirection="row" alignItems="center" gap="6">
+    <text fontSize="12" color="#cccccc" width="70">Theme:</text>
+    <text name="btn-theme-prev" fontSize="14" color="#888888" backgroundColor="#33333388" padding="4" borderRadius="4" width="30" textAlign="center" cursor="pointer">&lt;</text>
+    <text name="theme-val" fontSize="10" color="#00ffcc" width="100" textAlign="center">Neon Holodeck</text>
+    <text name="btn-theme-next" fontSize="14" color="#888888" backgroundColor="#33333388" padding="4" borderRadius="4" width="30" textAlign="center" cursor="pointer">&gt;</text>
+  </container>
+  <text name="btn-back" fontSize="14" color="#888888" backgroundColor="#33333388" padding="6" borderRadius="6" width="120" textAlign="center" hover-backgroundColor="#55555588" cursor="pointer">BACK</text>
+</panel>

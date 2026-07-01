@@ -1,0 +1,11 @@
+<panel width="260" height="90" backgroundColor="#00000088" borderRadius="8" padding="8" flexDirection="column" gap="2">
+  <container flexDirection="row" justifyContent="space-between" width="100%">
+    <text name="score" fontSize="14" color="#00ffcc">Score: 0</text>
+    <text name="wave" fontSize="14" color="#ffcc00">Wave: 1</text>
+  </container>
+  <container flexDirection="row" justifyContent="space-between" width="100%">
+    <text name="cities" fontSize="12" color="#44ff88">Cities: 6/6</text>
+    <text name="ammo" fontSize="12" color="#88aaff">Ammo: 30</text>
+  </container>
+  <text name="time" fontSize="11" color="#888888">Mode: classic</text>
+</panel>

@@ -1,0 +1,14 @@
+<panel width="300" height="280" backgroundColor="#000000cc" borderRadius="12" padding="12" flexDirection="column" alignItems="center" gap="3">
+  <text fontSize="18" color="#00ffff" fontWeight="bold">LEADERBOARD</text>
+  <text name="lb-0" fontSize="10" color="#cccccc">1. ---</text>
+  <text name="lb-1" fontSize="10" color="#cccccc">2. ---</text>
+  <text name="lb-2" fontSize="10" color="#cccccc">3. ---</text>
+  <text name="lb-3" fontSize="10" color="#cccccc">4. ---</text>
+  <text name="lb-4" fontSize="10" color="#cccccc">5. ---</text>
+  <text name="lb-5" fontSize="10" color="#cccccc">6. ---</text>
+  <text name="lb-6" fontSize="10" color="#cccccc">7. ---</text>
+  <text name="lb-7" fontSize="10" color="#cccccc">8. ---</text>
+  <text name="lb-8" fontSize="10" color="#cccccc">9. ---</text>
+  <text name="lb-9" fontSize="10" color="#cccccc">10. ---</text>
+  <text name="btn-back" fontSize="14" color="#888888" backgroundColor="#33333388" padding="6" borderRadius="6" width="120" textAlign="center" hover-backgroundColor="#55555588" cursor="pointer">BACK</text>
+</panel>

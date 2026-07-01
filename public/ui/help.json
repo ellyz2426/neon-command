@@ -1,0 +1,507 @@
+{
+  "element": {
+    "sourceTag": "panel",
+    "type": "custom",
+    "children": [
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "HELP"
+        ],
+        "properties": {
+          "fontsize": "18",
+          "color": "#00ffff",
+          "fontweight": "bold"
+        },
+        "dataUid": "uid-2"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "-- Browser Controls --"
+        ],
+        "properties": {
+          "fontsize": "11",
+          "color": "#ffcc00",
+          "fontweight": "bold"
+        },
+        "dataUid": "uid-3"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Mouse: Aim crosshair"
+        ],
+        "properties": {
+          "fontsize": "10",
+          "color": "#cccccc"
+        },
+        "dataUid": "uid-4"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Click: Fire counter-missile"
+        ],
+        "properties": {
+          "fontsize": "10",
+          "color": "#cccccc"
+        },
+        "dataUid": "uid-5"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "ESC/P: Pause"
+        ],
+        "properties": {
+          "fontsize": "10",
+          "color": "#cccccc"
+        },
+        "dataUid": "uid-6"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "R: Rematch (game over)"
+        ],
+        "properties": {
+          "fontsize": "10",
+          "color": "#cccccc"
+        },
+        "dataUid": "uid-7"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "-- VR Controls --"
+        ],
+        "properties": {
+          "fontsize": "11",
+          "color": "#ffcc00",
+          "fontweight": "bold"
+        },
+        "dataUid": "uid-8"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Laser pointer: Aim"
+        ],
+        "properties": {
+          "fontsize": "10",
+          "color": "#cccccc"
+        },
+        "dataUid": "uid-9"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Trigger: Fire"
+        ],
+        "properties": {
+          "fontsize": "10",
+          "color": "#cccccc"
+        },
+        "dataUid": "uid-10"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "B: Pause"
+        ],
+        "properties": {
+          "fontsize": "10",
+          "color": "#cccccc"
+        },
+        "dataUid": "uid-11"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "-- Gameplay --"
+        ],
+        "properties": {
+          "fontsize": "11",
+          "color": "#ffcc00",
+          "fontweight": "bold"
+        },
+        "dataUid": "uid-12"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Defend 6 cities from incoming missiles"
+        ],
+        "properties": {
+          "fontsize": "9",
+          "color": "#cccccc"
+        },
+        "dataUid": "uid-13"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Fire counter-missiles to create blast zones"
+        ],
+        "properties": {
+          "fontsize": "9",
+          "color": "#cccccc"
+        },
+        "dataUid": "uid-14"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Blast zones destroy enemy missiles on contact"
+        ],
+        "properties": {
+          "fontsize": "9",
+          "color": "#cccccc"
+        },
+        "dataUid": "uid-15"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Cities destroyed = game over when all gone"
+        ],
+        "properties": {
+          "fontsize": "9",
+          "color": "#cccccc"
+        },
+        "dataUid": "uid-16"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "-- Threat Types --"
+        ],
+        "properties": {
+          "fontsize": "11",
+          "color": "#ffcc00",
+          "fontweight": "bold"
+        },
+        "dataUid": "uid-17"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Red: Normal missile - straight path"
+        ],
+        "properties": {
+          "fontsize": "9",
+          "color": "#ff3333"
+        },
+        "dataUid": "uid-18"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Orange: MIRV - splits into 3"
+        ],
+        "properties": {
+          "fontsize": "9",
+          "color": "#ff8800"
+        },
+        "dataUid": "uid-19"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Magenta: Smart - dodges blasts"
+        ],
+        "properties": {
+          "fontsize": "9",
+          "color": "#ff00ff"
+        },
+        "dataUid": "uid-20"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Red box: Bomber - drops bombs"
+        ],
+        "properties": {
+          "fontsize": "9",
+          "color": "#ff4444"
+        },
+        "dataUid": "uid-21"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "BACK"
+        ],
+        "properties": {
+          "name": "btn-back",
+          "fontsize": "12",
+          "color": "#888888",
+          "backgroundcolor": "#33333388",
+          "padding": "4",
+          "borderradius": "6",
+          "width": "100",
+          "textalign": "center",
+          "hoverBackgroundcolor": "#55555588",
+          "cursor": "pointer"
+        },
+        "dataUid": "uid-22"
+      }
+    ],
+    "properties": {
+      "width": "320",
+      "height": "340",
+      "backgroundcolor": "#000000cc",
+      "borderradius": "12",
+      "padding": "12",
+      "flexdirection": "column",
+      "alignitems": "center",
+      "gap": "4"
+    },
+    "dataUid": "uid-1"
+  },
+  "classes": {},
+  "ranges": {
+    "uid-1": {
+      "start": {
+        "line": 0,
+        "column": 0
+      },
+      "end": {
+        "line": 22,
+        "column": 8
+      }
+    },
+    "uid-2": {
+      "start": {
+        "line": 1,
+        "column": 2
+      },
+      "end": {
+        "line": 1,
+        "column": 67
+      }
+    },
+    "uid-3": {
+      "start": {
+        "line": 2,
+        "column": 2
+      },
+      "end": {
+        "line": 2,
+        "column": 85
+      }
+    },
+    "uid-4": {
+      "start": {
+        "line": 3,
+        "column": 2
+      },
+      "end": {
+        "line": 3,
+        "column": 65
+      }
+    },
+    "uid-5": {
+      "start": {
+        "line": 4,
+        "column": 2
+      },
+      "end": {
+        "line": 4,
+        "column": 72
+      }
+    },
+    "uid-6": {
+      "start": {
+        "line": 5,
+        "column": 2
+      },
+      "end": {
+        "line": 5,
+        "column": 57
+      }
+    },
+    "uid-7": {
+      "start": {
+        "line": 6,
+        "column": 2
+      },
+      "end": {
+        "line": 6,
+        "column": 67
+      }
+    },
+    "uid-8": {
+      "start": {
+        "line": 7,
+        "column": 2
+      },
+      "end": {
+        "line": 7,
+        "column": 80
+      }
+    },
+    "uid-9": {
+      "start": {
+        "line": 8,
+        "column": 2
+      },
+      "end": {
+        "line": 8,
+        "column": 63
+      }
+    },
+    "uid-10": {
+      "start": {
+        "line": 9,
+        "column": 2
+      },
+      "end": {
+        "line": 9,
+        "column": 58
+      }
+    },
+    "uid-11": {
+      "start": {
+        "line": 10,
+        "column": 2
+      },
+      "end": {
+        "line": 10,
+        "column": 53
+      }
+    },
+    "uid-12": {
+      "start": {
+        "line": 11,
+        "column": 2
+      },
+      "end": {
+        "line": 11,
+        "column": 77
+      }
+    },
+    "uid-13": {
+      "start": {
+        "line": 12,
+        "column": 2
+      },
+      "end": {
+        "line": 12,
+        "column": 82
+      }
+    },
+    "uid-14": {
+      "start": {
+        "line": 13,
+        "column": 2
+      },
+      "end": {
+        "line": 13,
+        "column": 87
+      }
+    },
+    "uid-15": {
+      "start": {
+        "line": 14,
+        "column": 2
+      },
+      "end": {
+        "line": 14,
+        "column": 89
+      }
+    },
+    "uid-16": {
+      "start": {
+        "line": 15,
+        "column": 2
+      },
+      "end": {
+        "line": 15,
+        "column": 86
+      }
+    },
+    "uid-17": {
+      "start": {
+        "line": 16,
+        "column": 2
+      },
+      "end": {
+        "line": 16,
+        "column": 81
+      }
+    },
+    "uid-18": {
+      "start": {
+        "line": 17,
+        "column": 2
+      },
+      "end": {
+        "line": 17,
+        "column": 79
+      }
+    },
+    "uid-19": {
+      "start": {
+        "line": 18,
+        "column": 2
+      },
+      "end": {
+        "line": 18,
+        "column": 72
+      }
+    },
+    "uid-20": {
+      "start": {
+        "line": 19,
+        "column": 2
+      },
+      "end": {
+        "line": 19,
+        "column": 74
+      }
+    },
+    "uid-21": {
+      "start": {
+        "line": 20,
+        "column": 2
+      },
+      "end": {
+        "line": 20,
+        "column": 73
+      }
+    },
+    "uid-22": {
+      "start": {
+        "line": 21,
+        "column": 2
+      },
+      "end": {
+        "line": 21,
+        "column": 204
+      }
+    }
+  }
+}
