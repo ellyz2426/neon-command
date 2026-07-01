@@ -1,110 +1,63 @@
-# Neon Asteroids VR
+# Neon Command VR
 
-A neon-holodeck arcade asteroids game built with IWSDK. Inertia-based ship combat with progressive waves, boss fights, weapon upgrades, and full VR controller support.
+A Missile Command-style defense game built with [IWSDK](https://iwsdk.dev) for VR and browser.
 
-## Play
+**[Play Now](https://ellyz2426.github.io/neon-command/)**
 
-https://ellyz2426.github.io/neon-asteroids/
+## Gameplay
 
-## Features
+Defend 6 neon cities from incoming warheads. Aim your crosshair and fire counter-missiles that create expanding blast zones. Anything caught in the blast radius is destroyed.
 
-### Gameplay
-- **6 Game Modes:** Classic, Survival, Blitz (60s), Zen, Practice, Endless
-- **4 Difficulty Levels:** Easy, Normal, Hard, Insane (with score multipliers)
-- **Progressive Wave System:** Increasingly challenging waves with boss fights every 5 levels
-- **Boss Asteroids:** 12 HP with orbiting rings, damage-based glow, trail particles
-- **Weapon Upgrade System:** 5 tiers earned through kills (Dual Shot -> Fast Reload -> Tri-Beam -> Plasma Bolts -> Omega Cannon)
-- **Power-up Magnet:** Tier 3+ weapons attract nearby power-ups
-- **Wave Clear Bonus:** Extra points for clearing waves quickly
-- **Combo System:** Score multiplier that builds with consecutive kills (up to 6x)
-- **Kill Streaks:** Track rapid kills for bonus achievements
+### Threat Types
+- **Normal Missile** (red) - Straight-line trajectory
+- **MIRV** (orange) - Splits into 3 warheads at mid-flight
+- **Smart Missile** (magenta) - Zigzags and dodges blast zones
+- **Bomber** (red box) - Flies horizontally, drops bombs
 
-### Power-Ups (9 types)
-Shield, Rapid Fire, Spread Shot, Piercing, Slow Motion, Smart Bomb, Extra Life, Homing Missiles, Double Score
+### Game Modes
+1. **Classic** - 20 waves, defend all cities
+2. **Survival** - Endless waves, no mercy
+3. **Blitz** - 60-second score attack
+4. **Wave Defense** - 10 preset challenges
+5. **Daily Challenge** - Date-seeded waves
+6. **Practice** - Unlimited ammo, no damage
+7. **Turret** - Single turret, fast fire
+8. **Marathon** - Extended 50-wave campaign
 
-### Visuals
-- 5 visual themes (Neon Holodeck, Crimson Nebula, Solar Flare, Ultra Violet, Emerald Void)
-- 8 unlockable ship skins with earn requirements
-- Screen shake on explosions (intensity scales with asteroid size)
-- Shockwave ring effects on large explosions
-- Ship debris fragments on death
-- Boss trail particles with HP-based color
-- 3D score popup indicators with combo-based coloring
-- Thruster trail particle effects
-- Animated star field with twinkling
-- Arena boundary proximity warning
+## Controls
 
-### Progression
-- **80 Achievements** across score, levels, combos, power-ups, modes, accuracy, kills
-- **localStorage Persistence** -- high scores, achievements, stats, leaderboard, settings saved across sessions
-- **Ship Skin Unlocking** -- earn skins through score and level milestones
-- **XP/Level System** based on total kills
-- **Performance Rating** (D -> S) at game over
+### Browser
+- **Mouse** - Aim crosshair
+- **Click** - Fire counter-missile
+- **Space/F** - Fire counter-missile
+- **ESC/P** - Pause
+- **R** - Rematch (game over)
 
-### Controls
-- **Keyboard:** WASD/Arrows to move, Space/J to fire, P/Escape to pause
-- **VR Controllers:** Left thumbstick to turn/thrust, left trigger to thrust, right trigger to fire, B to pause
-
-### Technical
-- Built with IWSDK (Immersive Web SDK)
-- 9 PanelUI spatial panels (HUD, Menu, Game Over, Achievements, Settings, Pause, Minimap, Power Bar, Toast)
-- ECS architecture with 5 custom systems
-- XR controller support via InputComponent
-- Object pooling for bullets and particles
-- Follower-based head-locked HUD panels
-
-## Development
-
-```bash
-npm install
-npm run dev
-npm run build
-```
-
-[Play Now](https://ellyz2426.github.io/neon-asteroids/)
+### VR
+- **Laser pointer** - Aim
+- **Trigger** - Fire
+- **B** - Pause
 
 ## Features
 
-### Core Gameplay
-- **Inertia-based ship movement** — thrust, rotate, drift with momentum and drag
-- **Arena wraparound** — fly off one side, appear on the other
-- **Asteroid splitting** — large -> medium -> small with increasing speed
-- **Boss asteroids** — appear every 5 levels with 12 HP, orbiting rings, and split into 4 large asteroids
-- **Weapon upgrade system** — kills unlock 5 tiers: Dual Shot -> Fast Reload -> Tri-Beam -> Plasma Bolts -> Omega Cannon
+- 40 achievements
+- 8 crosshair skins (gameplay-gated)
+- 5 holodeck themes
+- XP/Level progression (50 levels)
+- Top 20 leaderboard
+- Career stats dashboard
+- Chain blast system (multi-kills create secondary explosions)
+- 3 missile bases with limited ammo
+- 3 difficulty levels
+- Procedural audio (15+ SFX + ambient drone)
+- 150-particle pool for explosions
+- Holodeck environment with floating decorations
+- localStorage persistence
+- Dual runtime: VR + browser
 
-### 9 Power-ups
-Shield, Rapid Fire, Spread Shot, Piercing, Slow Motion, Smart Bomb, Extra Life, Homing Missiles, Double Score
+## Tech
 
-### 6 Game Modes
-- **Classic** — wave-based, 3 lives
-- **Survival** — 1 life, increasingly intense waves
-- **Blitz** — 60-second timed high score run
-- **Zen** — no death, infinite lives for relaxed play
-- **Practice** — easy difficulty for learning
-- **Endless** — continuous spawning, no waves, ramps in intensity forever
-
-### 4 Difficulty Levels
-Easy (0.5x score), Normal, Hard (1.5x score), Insane (2x score)
-
-### 80 Achievements
-Score milestones, level progress, combo chains, boss defeats, mode completions, weapon tier unlocks, and more
-
-### 5 Visual Themes and 8 Ship Skins
-
-### Controls
-
-**Keyboard:** WASD/Arrows (move), Space/J (fire), P/Escape (pause)
-
-**VR Controllers:** Left Stick (turn/thrust), Left Trigger (thrust), Right Trigger (fire), B (pause)
-
-## Technical
-- Built with [IWSDK](https://iwsdk.dev) v0.4.x
-- 9 PanelUI spatial panels
-- ECS architecture with 6 systems
-- XR and browser-first dual runtime
-
-## Development
-```bash
-npm install
-npm run dev
-```
+- IWSDK 0.4.1 (WebXR)
+- 15 PanelUI spatial UI panels (zero HTML DOM)
+- 1,510 lines TypeScript + 218 lines uikitml
+- Dual VR + browser runtime
