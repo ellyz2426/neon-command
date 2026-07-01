@@ -1,0 +1,325 @@
+{
+  "element": {
+    "sourceTag": "panel",
+    "type": "custom",
+    "children": [
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "SELECT MODE"
+        ],
+        "properties": {
+          "fontsize": "20",
+          "color": "#00ffff",
+          "fontweight": "bold"
+        },
+        "dataUid": "uid-2"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Classic - 20 waves"
+        ],
+        "properties": {
+          "name": "btn-classic",
+          "fontsize": "14",
+          "color": "#00ffcc",
+          "backgroundcolor": "#00333388",
+          "padding": "5",
+          "borderradius": "6",
+          "width": "220",
+          "textalign": "center",
+          "hoverBackgroundcolor": "#00555588",
+          "cursor": "pointer"
+        },
+        "dataUid": "uid-3"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Survival - Endless"
+        ],
+        "properties": {
+          "name": "btn-survival",
+          "fontsize": "14",
+          "color": "#ff8844",
+          "backgroundcolor": "#00333388",
+          "padding": "5",
+          "borderradius": "6",
+          "width": "220",
+          "textalign": "center",
+          "hoverBackgroundcolor": "#00555588",
+          "cursor": "pointer"
+        },
+        "dataUid": "uid-4"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Blitz - 60s attack"
+        ],
+        "properties": {
+          "name": "btn-blitz",
+          "fontsize": "14",
+          "color": "#ff4466",
+          "backgroundcolor": "#00333388",
+          "padding": "5",
+          "borderradius": "6",
+          "width": "220",
+          "textalign": "center",
+          "hoverBackgroundcolor": "#00555588",
+          "cursor": "pointer"
+        },
+        "dataUid": "uid-5"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Wave Defense - 10 challenges"
+        ],
+        "properties": {
+          "name": "btn-wave_defense",
+          "fontsize": "14",
+          "color": "#44ff88",
+          "backgroundcolor": "#00333388",
+          "padding": "5",
+          "borderradius": "6",
+          "width": "220",
+          "textalign": "center",
+          "hoverBackgroundcolor": "#00555588",
+          "cursor": "pointer"
+        },
+        "dataUid": "uid-6"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Daily - Seeded waves"
+        ],
+        "properties": {
+          "name": "btn-daily",
+          "fontsize": "14",
+          "color": "#ffcc00",
+          "backgroundcolor": "#00333388",
+          "padding": "5",
+          "borderradius": "6",
+          "width": "220",
+          "textalign": "center",
+          "hoverBackgroundcolor": "#00555588",
+          "cursor": "pointer"
+        },
+        "dataUid": "uid-7"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Practice - No damage"
+        ],
+        "properties": {
+          "name": "btn-practice",
+          "fontsize": "14",
+          "color": "#88ff88",
+          "backgroundcolor": "#00333388",
+          "padding": "5",
+          "borderradius": "6",
+          "width": "220",
+          "textalign": "center",
+          "hoverBackgroundcolor": "#00555588",
+          "cursor": "pointer"
+        },
+        "dataUid": "uid-8"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Turret - Single turret"
+        ],
+        "properties": {
+          "name": "btn-turret",
+          "fontsize": "14",
+          "color": "#ff88ff",
+          "backgroundcolor": "#00333388",
+          "padding": "5",
+          "borderradius": "6",
+          "width": "220",
+          "textalign": "center",
+          "hoverBackgroundcolor": "#00555588",
+          "cursor": "pointer"
+        },
+        "dataUid": "uid-9"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Marathon - 50 waves"
+        ],
+        "properties": {
+          "name": "btn-marathon",
+          "fontsize": "14",
+          "color": "#8888ff",
+          "backgroundcolor": "#00333388",
+          "padding": "5",
+          "borderradius": "6",
+          "width": "220",
+          "textalign": "center",
+          "hoverBackgroundcolor": "#00555588",
+          "cursor": "pointer"
+        },
+        "dataUid": "uid-10"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "BACK"
+        ],
+        "properties": {
+          "name": "btn-back",
+          "fontsize": "14",
+          "color": "#888888",
+          "backgroundcolor": "#33333388",
+          "padding": "5",
+          "borderradius": "6",
+          "width": "120",
+          "textalign": "center",
+          "hoverBackgroundcolor": "#55555588",
+          "cursor": "pointer"
+        },
+        "dataUid": "uid-11"
+      }
+    ],
+    "properties": {
+      "width": "320",
+      "height": "320",
+      "backgroundcolor": "#000000cc",
+      "borderradius": "12",
+      "padding": "16",
+      "flexdirection": "column",
+      "alignitems": "center",
+      "gap": "6"
+    },
+    "dataUid": "uid-1"
+  },
+  "classes": {},
+  "ranges": {
+    "uid-1": {
+      "start": {
+        "line": 0,
+        "column": 0
+      },
+      "end": {
+        "line": 11,
+        "column": 8
+      }
+    },
+    "uid-2": {
+      "start": {
+        "line": 1,
+        "column": 2
+      },
+      "end": {
+        "line": 1,
+        "column": 74
+      }
+    },
+    "uid-3": {
+      "start": {
+        "line": 2,
+        "column": 2
+      },
+      "end": {
+        "line": 2,
+        "column": 221
+      }
+    },
+    "uid-4": {
+      "start": {
+        "line": 3,
+        "column": 2
+      },
+      "end": {
+        "line": 3,
+        "column": 222
+      }
+    },
+    "uid-5": {
+      "start": {
+        "line": 4,
+        "column": 2
+      },
+      "end": {
+        "line": 4,
+        "column": 219
+      }
+    },
+    "uid-6": {
+      "start": {
+        "line": 5,
+        "column": 2
+      },
+      "end": {
+        "line": 5,
+        "column": 236
+      }
+    },
+    "uid-7": {
+      "start": {
+        "line": 6,
+        "column": 2
+      },
+      "end": {
+        "line": 6,
+        "column": 221
+      }
+    },
+    "uid-8": {
+      "start": {
+        "line": 7,
+        "column": 2
+      },
+      "end": {
+        "line": 7,
+        "column": 224
+      }
+    },
+    "uid-9": {
+      "start": {
+        "line": 8,
+        "column": 2
+      },
+      "end": {
+        "line": 8,
+        "column": 224
+      }
+    },
+    "uid-10": {
+      "start": {
+        "line": 9,
+        "column": 2
+      },
+      "end": {
+        "line": 9,
+        "column": 223
+      }
+    },
+    "uid-11": {
+      "start": {
+        "line": 10,
+        "column": 2
+      },
+      "end": {
+        "line": 10,
+        "column": 204
+      }
+    }
+  }
+}

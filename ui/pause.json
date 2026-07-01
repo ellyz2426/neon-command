@@ -1,0 +1,115 @@
+{
+  "element": {
+    "sourceTag": "panel",
+    "type": "custom",
+    "children": [
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "PAUSED"
+        ],
+        "properties": {
+          "fontsize": "22",
+          "color": "#ffcc00",
+          "fontweight": "bold"
+        },
+        "dataUid": "uid-2"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "RESUME"
+        ],
+        "properties": {
+          "name": "btn-resume",
+          "fontsize": "16",
+          "color": "#00ffcc",
+          "backgroundcolor": "#00333388",
+          "padding": "8",
+          "borderradius": "6",
+          "width": "160",
+          "textalign": "center",
+          "hoverBackgroundcolor": "#00555588",
+          "cursor": "pointer"
+        },
+        "dataUid": "uid-3"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "QUIT"
+        ],
+        "properties": {
+          "name": "btn-quit",
+          "fontsize": "16",
+          "color": "#ff4444",
+          "backgroundcolor": "#33000088",
+          "padding": "8",
+          "borderradius": "6",
+          "width": "160",
+          "textalign": "center",
+          "hoverBackgroundcolor": "#55000088",
+          "cursor": "pointer"
+        },
+        "dataUid": "uid-4"
+      }
+    ],
+    "properties": {
+      "width": "220",
+      "height": "130",
+      "backgroundcolor": "#000000cc",
+      "borderradius": "12",
+      "padding": "16",
+      "flexdirection": "column",
+      "alignitems": "center",
+      "gap": "12"
+    },
+    "dataUid": "uid-1"
+  },
+  "classes": {},
+  "ranges": {
+    "uid-1": {
+      "start": {
+        "line": 0,
+        "column": 0
+      },
+      "end": {
+        "line": 4,
+        "column": 8
+      }
+    },
+    "uid-2": {
+      "start": {
+        "line": 1,
+        "column": 2
+      },
+      "end": {
+        "line": 1,
+        "column": 69
+      }
+    },
+    "uid-3": {
+      "start": {
+        "line": 2,
+        "column": 2
+      },
+      "end": {
+        "line": 2,
+        "column": 208
+      }
+    },
+    "uid-4": {
+      "start": {
+        "line": 3,
+        "column": 2
+      },
+      "end": {
+        "line": 3,
+        "column": 204
+      }
+    }
+  }
+}

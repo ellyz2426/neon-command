@@ -1,0 +1,56 @@
+{
+  "element": {
+    "sourceTag": "panel",
+    "type": "custom",
+    "children": [
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Achievement!"
+        ],
+        "properties": {
+          "name": "toast-text",
+          "fontsize": "12",
+          "color": "#ffcc00",
+          "textalign": "center"
+        },
+        "dataUid": "uid-2"
+      }
+    ],
+    "properties": {
+      "width": "200",
+      "height": "36",
+      "backgroundcolor": "#00000088",
+      "borderradius": "6",
+      "padding": "6",
+      "flexdirection": "row",
+      "justifycontent": "center",
+      "alignitems": "center"
+    },
+    "dataUid": "uid-1"
+  },
+  "classes": {},
+  "ranges": {
+    "uid-1": {
+      "start": {
+        "line": 0,
+        "column": 0
+      },
+      "end": {
+        "line": 2,
+        "column": 8
+      }
+    },
+    "uid-2": {
+      "start": {
+        "line": 1,
+        "column": 2
+      },
+      "end": {
+        "line": 1,
+        "column": 94
+      }
+    }
+  }
+}

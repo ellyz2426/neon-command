@@ -1,0 +1,288 @@
+{
+  "element": {
+    "sourceTag": "panel",
+    "type": "custom",
+    "children": [
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "NEON COMMAND"
+        ],
+        "properties": {
+          "fontsize": "28",
+          "color": "#00ffff",
+          "fontweight": "bold"
+        },
+        "dataUid": "uid-2"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "Level 1"
+        ],
+        "properties": {
+          "name": "level-display",
+          "fontsize": "10",
+          "color": "#888888"
+        },
+        "dataUid": "uid-3"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "PLAY"
+        ],
+        "properties": {
+          "name": "btn-play",
+          "fontsize": "16",
+          "color": "#00ffff",
+          "backgroundcolor": "#00333388",
+          "padding": "6",
+          "borderradius": "6",
+          "width": "180",
+          "textalign": "center",
+          "hoverBackgroundcolor": "#00555588",
+          "cursor": "pointer"
+        },
+        "dataUid": "uid-4"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "SCORES"
+        ],
+        "properties": {
+          "name": "btn-scores",
+          "fontsize": "16",
+          "color": "#00ffff",
+          "backgroundcolor": "#00333388",
+          "padding": "6",
+          "borderradius": "6",
+          "width": "180",
+          "textalign": "center",
+          "hoverBackgroundcolor": "#00555588",
+          "cursor": "pointer"
+        },
+        "dataUid": "uid-5"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "ACHIEVEMENTS"
+        ],
+        "properties": {
+          "name": "btn-achievements",
+          "fontsize": "16",
+          "color": "#00ffff",
+          "backgroundcolor": "#00333388",
+          "padding": "6",
+          "borderradius": "6",
+          "width": "180",
+          "textalign": "center",
+          "hoverBackgroundcolor": "#00555588",
+          "cursor": "pointer"
+        },
+        "dataUid": "uid-6"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "STATS"
+        ],
+        "properties": {
+          "name": "btn-stats",
+          "fontsize": "16",
+          "color": "#00ffff",
+          "backgroundcolor": "#00333388",
+          "padding": "6",
+          "borderradius": "6",
+          "width": "180",
+          "textalign": "center",
+          "hoverBackgroundcolor": "#00555588",
+          "cursor": "pointer"
+        },
+        "dataUid": "uid-7"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "CROSSHAIR SKINS"
+        ],
+        "properties": {
+          "name": "btn-skins",
+          "fontsize": "16",
+          "color": "#00ffff",
+          "backgroundcolor": "#00333388",
+          "padding": "6",
+          "borderradius": "6",
+          "width": "180",
+          "textalign": "center",
+          "hoverBackgroundcolor": "#00555588",
+          "cursor": "pointer"
+        },
+        "dataUid": "uid-8"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "SETTINGS"
+        ],
+        "properties": {
+          "name": "btn-settings",
+          "fontsize": "16",
+          "color": "#00ffff",
+          "backgroundcolor": "#00333388",
+          "padding": "6",
+          "borderradius": "6",
+          "width": "180",
+          "textalign": "center",
+          "hoverBackgroundcolor": "#00555588",
+          "cursor": "pointer"
+        },
+        "dataUid": "uid-9"
+      },
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "HELP"
+        ],
+        "properties": {
+          "name": "btn-help",
+          "fontsize": "16",
+          "color": "#00ffff",
+          "backgroundcolor": "#00333388",
+          "padding": "6",
+          "borderradius": "6",
+          "width": "180",
+          "textalign": "center",
+          "hoverBackgroundcolor": "#00555588",
+          "cursor": "pointer"
+        },
+        "dataUid": "uid-10"
+      }
+    ],
+    "properties": {
+      "width": "320",
+      "height": "280",
+      "backgroundcolor": "#000000cc",
+      "borderradius": "12",
+      "padding": "16",
+      "flexdirection": "column",
+      "alignitems": "center",
+      "gap": "8"
+    },
+    "dataUid": "uid-1"
+  },
+  "classes": {},
+  "ranges": {
+    "uid-1": {
+      "start": {
+        "line": 0,
+        "column": 0
+      },
+      "end": {
+        "line": 10,
+        "column": 8
+      }
+    },
+    "uid-2": {
+      "start": {
+        "line": 1,
+        "column": 2
+      },
+      "end": {
+        "line": 1,
+        "column": 75
+      }
+    },
+    "uid-3": {
+      "start": {
+        "line": 2,
+        "column": 2
+      },
+      "end": {
+        "line": 2,
+        "column": 73
+      }
+    },
+    "uid-4": {
+      "start": {
+        "line": 3,
+        "column": 2
+      },
+      "end": {
+        "line": 3,
+        "column": 204
+      }
+    },
+    "uid-5": {
+      "start": {
+        "line": 4,
+        "column": 2
+      },
+      "end": {
+        "line": 4,
+        "column": 208
+      }
+    },
+    "uid-6": {
+      "start": {
+        "line": 5,
+        "column": 2
+      },
+      "end": {
+        "line": 5,
+        "column": 220
+      }
+    },
+    "uid-7": {
+      "start": {
+        "line": 6,
+        "column": 2
+      },
+      "end": {
+        "line": 6,
+        "column": 206
+      }
+    },
+    "uid-8": {
+      "start": {
+        "line": 7,
+        "column": 2
+      },
+      "end": {
+        "line": 7,
+        "column": 216
+      }
+    },
+    "uid-9": {
+      "start": {
+        "line": 8,
+        "column": 2
+      },
+      "end": {
+        "line": 8,
+        "column": 212
+      }
+    },
+    "uid-10": {
+      "start": {
+        "line": 9,
+        "column": 2
+      },
+      "end": {
+        "line": 9,
+        "column": 204
+      }
+    }
+  }
+}
